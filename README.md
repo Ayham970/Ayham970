@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Amerged+-user%3AAyham970&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AAyham970%20type%3Apr%20is%3Amerged%20-user%3AAyham970&label=merged%20upstream&color=00c853&style=for-the-badge&logo=github&logoColor=white" alt="Merged PRs upstream" /></a>
-  <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Aopen+-user%3AAyham970&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AAyham970%20type%3Apr%20is%3Aopen%20-user%3AAyham970&label=in%20review&color=0575E6&style=for-the-badge&logo=github&logoColor=white" alt="PRs in review" /></a>
+  <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Amerged+-user%3AAyham970&type=pullrequests"><img src="https://img.shields.io/badge/merged_upstream-123-00c853?style=for-the-badge&logo=github&logoColor=white" alt="123 merged upstream" /></a>
+  <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Aopen+-user%3AAyham970&type=pullrequests"><img src="https://img.shields.io/badge/in_review-43-0575E6?style=for-the-badge&logo=github&logoColor=white" alt="43 in review" /></a>
   <img src="https://img.shields.io/badge/projects-15%2B-8E2DE2?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Projects contributed to" />
   <img src="https://komarev.com/ghpvc/?username=Ayham970&label=views&color=ff6d00&style=for-the-badge" alt="Profile views" />
 </p>
@@ -40,58 +40,58 @@ ask_me_about: [nuclei, CVEs, PDPL / privacy compliance, open source]
 
 ## 🌍 Where I contribute
 
-<p align="center"><sub>Live counts of my merged pull requests in each project</sub></p>
+<p align="center"><sub>Merged pull requests per project</sub></p>
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/projectdiscovery/nuclei-templates/pulls?q=author%3AAyham970+is%3Amerged"><b>🛡️ nuclei-templates</b></a><br/>
       <sub>CVE detection templates</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Aprojectdiscovery%2Fnuclei-templates%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-16-00c853?style=flat-square" alt="16 merged" />
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/SchemaStore/schemastore/pulls?q=author%3AAyham970+is%3Amerged"><b>🧩 SchemaStore</b></a><br/>
       <sub>JSON schemas for editors</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3ASchemaStore%2Fschemastore%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-22-00c853?style=flat-square" alt="22 merged" />
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/enthec/webappanalyzer/pulls?q=author%3AAyham970+is%3Amerged"><b>🔎 webappanalyzer</b></a><br/>
       <sub>Web tech fingerprints</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Aenthec%2Fwebappanalyzer%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-16-00c853?style=flat-square" alt="16 merged" />
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/devicons/devicon/pulls?q=author%3AAyham970+is%3Amerged"><b>🎨 devicon</b></a><br/>
       <sub>Icons for dev tools</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Adevicons%2Fdevicon%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-11-00c853?style=flat-square" alt="11 merged" />
     </td>
     <td align="center">
       <a href="https://github.com/microsoft/winget-pkgs/pulls?q=author%3AAyham970+is%3Amerged"><b>📦 winget-pkgs</b></a><br/>
       <sub>Windows package manifests</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Amicrosoft%2Fwinget-pkgs%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-8-00c853?style=flat-square" alt="8 merged" />
     </td>
     <td align="center">
       <a href="https://github.com/OWASP/wstg/pulls?q=author%3AAyham970+is%3Amerged"><b>📘 OWASP WSTG</b></a><br/>
       <sub>Web Security Testing Guide</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3AOWASP%2Fwstg%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-5-00c853?style=flat-square" alt="5 merged" />
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/github/advisory-database/pulls?q=author%3AAyham970+is%3Amerged"><b>🚨 advisory-database</b></a><br/>
       <sub>GitHub security advisories</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Agithub%2Fadvisory-database%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-5-00c853?style=flat-square" alt="5 merged" />
     </td>
     <td align="center">
       <a href="https://github.com/endoflife-date/endoflife.date/pulls?q=author%3AAyham970+is%3Amerged"><b>📅 endoflife.date</b></a><br/>
       <sub>Release lifecycle data</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Aendoflife-date%2Fendoflife.date%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-8-00c853?style=flat-square" alt="8 merged" />
     </td>
     <td align="center">
       <a href="https://github.com/python/typeshed/pulls?q=author%3AAyham970+is%3Amerged"><b>🐍 typeshed</b></a><br/>
       <sub>Python type stubs</sub><br/>
-      <img src="https://img.shields.io/github/issues-search?query=repo%3Apython%2Ftypeshed%20author%3AAyham970%20is%3Amerged&label=merged&color=00c853&style=flat-square" alt="merged" />
+      <img src="https://img.shields.io/badge/merged-7-00c853?style=flat-square" alt="7 merged" />
     </td>
   </tr>
 </table>
