@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Hey, I'm Ayham. Security and open source.">
+  <style>
+    .t { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+    .m { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace; }
+    .orb1 { animation: drift1 14s ease-in-out infinite alternate; }
+    .orb2 { animation: drift2 18s ease-in-out infinite alternate; }
+    .orb3 { animation: drift3 16s ease-in-out infinite alternate; }
+    @keyframes drift1 { to { transform: translate(120px, 40px); } }
+    @keyframes drift2 { to { transform: translate(-140px, -30px); } }
+    @keyframes drift3 { to { transform: translate(60px, -50px); } }
+    .title { opacity: 0; animation: in .9s cubic-bezier(.2,.8,.2,1) .2s forwards; }
+    .wave { transform-box: fill-box; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out 1s infinite; }
+    @keyframes in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    @keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(16deg); } 20%,40% { transform: rotate(-8deg); } }
+    .line { opacity: 0; animation: cycle 16s infinite; }
+    .l2 { animation-delay: 4s; } .l3 { animation-delay: 8s; } .l4 { animation-delay: 12s; }
+    @keyframes cycle { 0% { opacity: 0; transform: translateY(8px); } 3%,22% { opacity: 1; transform: none; } 25%,100% { opacity: 0; transform: translateY(-8px); } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(320px); } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#101935"/>
+      <stop offset="1" stop-color="#1d1036"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset=".5" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#d2a8ff"/>
+    </linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#39d353" stop-opacity=".35"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#58a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3"><stop offset="0" stop-color="#bc8cff" stop-opacity=".35"/><stop offset="1" stop-color="#bc8cff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39d353" stop-opacity="0"/>
+      <stop offset="1" stop-color="#39d353" stop-opacity=".10"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1000" height="300" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <rect width="1000" height="300" fill="url(#grid)"/>
+    <circle class="orb1" cx="160" cy="80" r="220" fill="url(#g1)"/>
+    <circle class="orb2" cx="860" cy="230" r="240" fill="url(#g2)"/>
+    <circle class="orb3" cx="560" cy="40" r="180" fill="url(#g3)"/>
+    <rect class="scan" x="0" y="0" width="1000" height="40" fill="url(#scanG)"/>
+  </g>
+
+  <!-- terminal chrome -->
+  <g transform="translate(60 52)">
+    <circle cx="0" cy="0" r="7" fill="#ff5f56"/>
+    <circle cx="22" cy="0" r="7" fill="#ffbd2e"/>
+    <circle cx="44" cy="0" r="7" fill="#27c93f"/>
+    <text x="70" y="5" class="m" font-size="14" fill="#8b949e">ayham@github:~</text>
+  </g>
+
+  <g class="title">
+    <text x="60" y="150" class="t" font-size="64" font-weight="800" fill="#e6edf3">Hey, I'm <tspan fill="url(#name)">Ayham</tspan></text>
+    <text x="585" y="148" class="t wave" font-size="56">👋</text>
+  </g>
+
+  <g class="m" font-size="22">
+    <text x="60" y="205" fill="#39d353">$</text>
+    <g transform="translate(86 0)">
+      <text class="line l1" y="205" fill="#c9d1d9">I find bugs upstream and send the fix</text>
+      <text class="line l2" y="205" fill="#c9d1d9">nuclei templates for fresh CVEs</text>
+      <text class="line l3" y="205" fill="#c9d1d9">JSON schemas, fingerprints, icons, packages</text>
+      <text class="line l4" y="205" fill="#c9d1d9">leave every repo better than you found it</text>
+    </g>
+  </g>
+
+  <g transform="translate(60 245)" class="m" font-size="14">
+    <rect width="104" height="30" rx="15" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".5"/>
+    <text x="52" y="20" text-anchor="middle" fill="#7ee787">security</text>
+    <rect x="116" width="128" height="30" rx="15" fill="#58a6ff" fill-opacity=".12" stroke="#58a6ff" stroke-opacity=".5"/>
+    <text x="180" y="20" text-anchor="middle" fill="#79c0ff">open source</text>
+    <rect x="256" width="124" height="30" rx="15" fill="#bc8cff" fill-opacity=".12" stroke="#bc8cff" stroke-opacity=".5"/>
+    <text x="318" y="20" text-anchor="middle" fill="#d2a8ff">automation</text>
+  </g>
+
+  <!-- shield mark -->
+  <g transform="translate(800 70)" opacity=".9">
+    <path d="M70 0 L140 26 V82 C140 130 108 160 70 176 C32 160 0 130 0 82 V26 Z" fill="none" stroke="url(#name)" stroke-width="4"/>
+    <path d="M70 18 L124 38 V82 C124 120 100 144 70 158 C40 144 16 120 16 82 V38 Z" fill="#ffffff" fill-opacity=".03"/>
+    <text x="70" y="104" text-anchor="middle" class="m" font-size="34" font-weight="700" fill="#e6edf3">&lt;/&gt;</text>
+    <animateTransform attributeName="transform" type="translate" values="800 70; 800 60; 800 70" dur="5s" repeatCount="indefinite"/>
+  </g>
+</svg>

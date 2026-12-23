@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-label="Merged pull requests per project">
+  <style>
+    .bar { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow 1.1s cubic-bezier(.2,.8,.2,1) forwards; }
+    .num { opacity:0; animation: fade .5s ease forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes fade { to { opacity:1; } }
+  </style>
+  <rect x="1" y="1" width="998" height="448" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <text x="28" y="36" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="2" fill="#8b949e">MERGED PULL REQUESTS BY PROJECT</text>
+  
+  <text x="216" y="75" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">SchemaStore</text>
+  <rect x="230" y="60" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.00s" x="230" y="60" width="660" height="22" rx="11" fill="#39d353"/>
+  <text class="num" style="animation-delay:0.50s" x="902" y="77" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#39d353">22</text>
+  <text x="216" y="113" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">nuclei-templates</text>
+  <rect x="230" y="98" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.08s" x="230" y="98" width="510" height="22" rx="11" fill="#2ea8c9"/>
+  <text class="num" style="animation-delay:0.58s" x="752" y="115" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#2ea8c9">17</text>
+  <text x="216" y="151" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">webappanalyzer</text>
+  <rect x="230" y="136" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.16s" x="230" y="136" width="510" height="22" rx="11" fill="#58a6ff"/>
+  <text class="num" style="animation-delay:0.66s" x="752" y="153" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#58a6ff">17</text>
+  <text x="216" y="189" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">devicon</text>
+  <rect x="230" y="174" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.24s" x="230" y="174" width="330" height="22" rx="11" fill="#7c8cff"/>
+  <text class="num" style="animation-delay:0.74s" x="572" y="191" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#7c8cff">11</text>
+  <text x="216" y="227" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">endoflife.date</text>
+  <rect x="230" y="212" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.32s" x="230" y="212" width="240" height="22" rx="11" fill="#a371f7"/>
+  <text class="num" style="animation-delay:0.82s" x="482" y="229" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#a371f7">8</text>
+  <text x="216" y="265" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">winget-pkgs</text>
+  <rect x="230" y="250" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.40s" x="230" y="250" width="240" height="22" rx="11" fill="#d2a8ff"/>
+  <text class="num" style="animation-delay:0.90s" x="482" y="267" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#d2a8ff">8</text>
+  <text x="216" y="303" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">typeshed</text>
+  <rect x="230" y="288" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.48s" x="230" y="288" width="210" height="22" rx="11" fill="#f778ba"/>
+  <text class="num" style="animation-delay:0.98s" x="452" y="305" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f778ba">7</text>
+  <text x="216" y="341" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">GitHub Advisory DB</text>
+  <rect x="230" y="326" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.56s" x="230" y="326" width="210" height="22" rx="11" fill="#ff9f43"/>
+  <text class="num" style="animation-delay:1.06s" x="452" y="343" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#ff9f43">7</text>
+  <text x="216" y="379" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">vscode-icons</text>
+  <rect x="230" y="364" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.64s" x="230" y="364" width="180" height="22" rx="11" fill="#f2cc60"/>
+  <text class="num" style="animation-delay:1.14s" x="422" y="381" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f2cc60">6</text>
+  <text x="216" y="417" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">OWASP WSTG</text>
+  <rect x="230" y="402" width="660" height="22" rx="11" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.72s" x="230" y="402" width="150" height="22" rx="11" fill="#7ee787"/>
+  <text class="num" style="animation-delay:1.22s" x="392" y="419" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#7ee787">5</text>
+</svg>
