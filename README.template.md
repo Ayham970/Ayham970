@@ -1,6 +1,6 @@
 <!--
   This README is generated. Edit README.template.md, not README.md.
-  The "Refresh profile" GitHub Action rebuilds it and the cards in assets/ every 6 hours.
+  The "Refresh profile" GitHub Action rebuilds it and the cards in assets/ every hour.
 -->
 
 <p align="center">
