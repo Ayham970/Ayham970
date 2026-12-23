@@ -109,8 +109,8 @@ def stats_svg(merged, open_, projects, updated):
   </g>""")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{merged} pull requests merged upstream, {open_} in review, {projects} projects">
   <style>
-    .tile {{ opacity:0; animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }}
-    @keyframes rise {{ from {{ opacity:0; transform: translateY(14px); }} to {{ opacity:1; transform: translateY(0); }} }}
+    .tile {{ animation: rise .7s cubic-bezier(.2,.8,.2,1) both; }}
+    @keyframes rise {{ from {{ opacity:0; }} to {{ opacity:1; }} }}
   </style>
   <defs>
     <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
@@ -148,10 +148,10 @@ def projects_svg(counts):
   <text class="num" style="animation-delay:{d + .5:.2f}s" x="{label_w + bw + 12}" y="{y + 21}" font-family="{MONO}" font-size="16" font-weight="700" fill="{c}">{v}</text>""")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Merged pull requests per project">
   <style>
-    .bar {{ transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow 1.1s cubic-bezier(.2,.8,.2,1) forwards; }}
-    .num {{ opacity:0; animation: fade .5s ease forwards; }}
-    @keyframes grow {{ to {{ transform: scaleX(1); }} }}
-    @keyframes fade {{ to {{ opacity:1; }} }}
+    .bar {{ transform-box: fill-box; transform-origin: left center; animation: grow 1.1s cubic-bezier(.2,.8,.2,1) both; }}
+    .num {{ animation: fade .5s ease both; }}
+    @keyframes grow {{ from {{ transform: scaleX(0); }} to {{ transform: scaleX(1); }} }}
+    @keyframes fade {{ from {{ opacity:0; }} to {{ opacity:1; }} }}
   </style>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="#0d1117" stroke="#30363d"/>
   <text x="28" y="36" font-family="{MONO}" font-size="14" letter-spacing="2" fill="#8b949e">MERGED PULL REQUESTS BY PROJECT</text>

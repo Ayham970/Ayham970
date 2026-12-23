@@ -8,13 +8,14 @@
     @keyframes drift1 { to { transform: translate(120px, 40px); } }
     @keyframes drift2 { to { transform: translate(-140px, -30px); } }
     @keyframes drift3 { to { transform: translate(60px, -50px); } }
-    .title { opacity: 0; animation: in .9s cubic-bezier(.2,.8,.2,1) .2s forwards; }
+    .title { animation: in .9s cubic-bezier(.2,.8,.2,1) .2s both; }
     .wave { transform-box: fill-box; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out 1s infinite; }
-    @keyframes in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    @keyframes in { from { opacity: 0; } to { opacity: 1; } }
     @keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(16deg); } 20%,40% { transform: rotate(-8deg); } }
     .line { opacity: 0; animation: cycle 16s infinite; }
+    .l1 { opacity: 1; }
     .l2 { animation-delay: 4s; } .l3 { animation-delay: 8s; } .l4 { animation-delay: 12s; }
-    @keyframes cycle { 0% { opacity: 0; transform: translateY(8px); } 3%,22% { opacity: 1; transform: none; } 25%,100% { opacity: 0; transform: translateY(-8px); } }
+    @keyframes cycle { 0% { opacity: 0; } 3%,22% { opacity: 1; } 25%,100% { opacity: 0; } }
     .cursor { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
     .scan { animation: scan 6s linear infinite; }
