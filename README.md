@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Amerged+-user%3AAyham970&type=pullrequests">
-    <img src="assets/stats.svg" alt="127 pull requests merged upstream, 44 in review, across 18 projects" width="100%" />
+    <img src="assets/stats.svg" alt="131 pull requests merged upstream, 44 in review, across 19 projects" width="100%" />
   </a>
 </p>
 
@@ -58,12 +58,12 @@ Collaborating on security tooling, detection content and developer tools.
 
 | Merged | Project | Pull request |
 | --- | --- | --- |
+| `2026-12-23` | **FriendsOfPHP/security-advisories** | [Add tecnickcom/tcpdf CVE-2026-153640 (&lt;6.9.3) and CVE-2026-153641 (&lt;6.9.1)](https://github.com/FriendsOfPHP/security-advisories/pull/937) |
+| `2026-12-23` | **rubysec/ruby-advisory-db** | [Add openc3 CVE-2026-147510, CVE-2026-147525 and CVE-2026-147526 (fixed in 7.4.0)](https://github.com/rubysec/ruby-advisory-db/pull/1393) |
+| `2026-12-23` | **rubysec/ruby-advisory-db** | [Add avo CVE-2026-150203 (unbounded per_page, fixed in 3.35.7 and 4.5.11)](https://github.com/rubysec/ruby-advisory-db/pull/1392) |
+| `2026-12-23` | **FriendsOfPHP/security-advisories** | [Add nitsan/ns-backup CVE-2025-9573 (TYPO3-EXT-SA-2025-011)](https://github.com/FriendsOfPHP/security-advisories/pull/930) |
 | `2026-12-23` | **webappanalyzer** | [Add Funkwhale](https://github.com/enthec/webappanalyzer/pull/589) |
 | `2026-12-23` | **nuclei-templates** | [Add CVE-2026-69157 - Atomic Server &lt;= 0.40.1 - Unauthenticated Setup Invite Takeover](https://github.com/projectdiscovery/nuclei-templates/pull/18594) |
-| `2026-12-22` | **GitHub Advisory DB** | [\[GHSA-6552-jmpc-7cjf\] Add affected package](https://github.com/github/advisory-database/pull/12565) |
-| `2026-12-22` | **GitHub Advisory DB** | [\[GHSA-73g8-hq76-gmpg\] Add affected package](https://github.com/github/advisory-database/pull/12563) |
-| `2026-12-22` | **SchemaStore** | [size-limit: fix gzip/brotli defaults and limit units, add missing options](https://github.com/SchemaStore/schemastore/pull/6989) |
-| `2026-12-22` | **SchemaStore** | [nest-cli: add Nest CLI 12 compiler options, exec and specFileSuffix](https://github.com/SchemaStore/schemastore/pull/6988) |
 
 <p align="right"><a href="https://github.com/search?q=author%3AAyham970+type%3Apr+-user%3AAyham970&type=pullrequests&s=created&o=desc"><b>See every pull request →</b></a></p>
 
@@ -112,5 +112,5 @@ Collaborating on security tooling, detection content and developer tools.
 </p>
 
 <p align="center">
-  <sub>Stats refresh automatically · last update 2026-12-23 15:24 UTC</sub>
+  <sub>Stats refresh automatically · last update 2026-12-23 20:45 UTC</sub>
 </p>

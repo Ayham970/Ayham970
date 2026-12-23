@@ -40,12 +40,12 @@
   <rect x="230" y="326" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.56s" x="230" y="326" width="210" height="22" rx="11" fill="#ff9f43"/>
   <text class="num" style="animation-delay:1.06s" x="452" y="343" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#ff9f43">7</text>
-  <text x="216" y="379" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">vscode-icons</text>
+  <text x="216" y="379" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">ruby-advisory-db</text>
   <rect x="230" y="364" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.64s" x="230" y="364" width="180" height="22" rx="11" fill="#f2cc60"/>
   <text class="num" style="animation-delay:1.14s" x="422" y="381" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f2cc60">6</text>
-  <text x="216" y="417" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">OWASP WSTG</text>
+  <text x="216" y="417" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">vscode-icons</text>
   <rect x="230" y="402" width="660" height="22" rx="11" fill="#161b22"/>
-  <rect class="bar" style="animation-delay:0.72s" x="230" y="402" width="150" height="22" rx="11" fill="#7ee787"/>
-  <text class="num" style="animation-delay:1.22s" x="392" y="419" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#7ee787">5</text>
+  <rect class="bar" style="animation-delay:0.72s" x="230" y="402" width="180" height="22" rx="11" fill="#7ee787"/>
+  <text class="num" style="animation-delay:1.22s" x="422" y="419" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#7ee787">6</text>
 </svg>
