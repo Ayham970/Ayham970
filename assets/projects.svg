@@ -24,18 +24,18 @@
   <rect x="230" y="174" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.24s" x="230" y="174" width="330" height="22" rx="11" fill="#7c8cff"/>
   <text class="num" style="animation-delay:0.74s" x="572" y="191" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#7c8cff">11</text>
-  <text x="216" y="227" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">endoflife.date</text>
+  <text x="216" y="227" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">ruby-advisory-db</text>
   <rect x="230" y="212" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.32s" x="230" y="212" width="240" height="22" rx="11" fill="#a371f7"/>
   <text class="num" style="animation-delay:0.82s" x="482" y="229" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#a371f7">8</text>
-  <text x="216" y="265" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">winget-pkgs</text>
+  <text x="216" y="265" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">endoflife.date</text>
   <rect x="230" y="250" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.40s" x="230" y="250" width="240" height="22" rx="11" fill="#d2a8ff"/>
   <text class="num" style="animation-delay:0.90s" x="482" y="267" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#d2a8ff">8</text>
-  <text x="216" y="303" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">ruby-advisory-db</text>
+  <text x="216" y="303" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">winget-pkgs</text>
   <rect x="230" y="288" width="660" height="22" rx="11" fill="#161b22"/>
-  <rect class="bar" style="animation-delay:0.48s" x="230" y="288" width="210" height="22" rx="11" fill="#f778ba"/>
-  <text class="num" style="animation-delay:0.98s" x="452" y="305" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f778ba">7</text>
+  <rect class="bar" style="animation-delay:0.48s" x="230" y="288" width="240" height="22" rx="11" fill="#f778ba"/>
+  <text class="num" style="animation-delay:0.98s" x="482" y="305" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f778ba">8</text>
   <text x="216" y="341" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">typeshed</text>
   <rect x="230" y="326" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.56s" x="230" y="326" width="210" height="22" rx="11" fill="#ff9f43"/>
