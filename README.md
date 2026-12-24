@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Amerged+-user%3AAyham970&type=pullrequests">
-    <img src="assets/stats.svg" alt="134 pull requests merged upstream, 42 in review, across 20 projects" width="100%" />
+    <img src="assets/stats.svg" alt="134 pull requests merged upstream, 45 in review, across 20 projects" width="100%" />
   </a>
 </p>
 
@@ -112,5 +112,5 @@ Collaborating on security tooling, detection content and developer tools.
 </p>
 
 <p align="center">
-  <sub>Stats refresh automatically · last update 2026-12-24 16:46 UTC</sub>
+  <sub>Stats refresh automatically · last update 2026-12-24 17:46 UTC</sub>
 </p>
