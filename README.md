@@ -112,5 +112,5 @@ Collaborating on security tooling, detection content and developer tools.
 </p>
 
 <p align="center">
-  <sub>Stats refresh automatically · last update 2026-12-24 08:46 UTC</sub>
+  <sub>Stats refresh automatically · last update 2026-12-24 09:00 UTC</sub>
 </p>
