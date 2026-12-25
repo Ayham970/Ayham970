@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Amerged+-user%3AAyham970&type=pullrequests">
-    <img src="assets/stats.svg" alt="138 pull requests merged upstream, 42 in review, across 20 projects" width="100%" />
+    <img src="assets/stats.svg" alt="139 pull requests merged upstream, 41 in review, across 20 projects" width="100%" />
   </a>
 </p>
 
@@ -58,12 +58,12 @@ Collaborating on security tooling, detection content and developer tools.
 
 | Merged | Project | Pull request |
 | --- | --- | --- |
+| `2026-12-25` | **rubysec/ruby-advisory-db** | [Add pdf-reader CVE-2026-159134 (nested form XObject CPU exhaustion, unpatched)](https://github.com/rubysec/ruby-advisory-db/pull/1401) |
 | `2026-12-25` | **nuclei-templates** | [Add CVE-2026-94599 - NukeViet CMS 4.5.00 - 4.6.01 - Reflected Cross-Site Scripting](https://github.com/projectdiscovery/nuclei-templates/pull/18630) |
 | `2026-12-25` | **nuclei-templates** | [Add CVE-2026-95858 - CircleCI MCP Server 0.16.1 - 0.19.1 - Unauthenticated Tool Access...](https://github.com/projectdiscovery/nuclei-templates/pull/18628) |
 | `2026-12-25` | **nuclei-templates** | [Add CVE-2026-64854 - Versity S3 Gateway &lt; 1.7.0 - Pre-Auth LDAP Filter Injection](https://github.com/projectdiscovery/nuclei-templates/pull/18595) |
 | `2026-12-25` | **neilotoole/sq** | [Run WITH ... INSERT, UPDATE and DELETE as statements in sq sql](https://github.com/neilotoole/sq/pull/2285) |
 | `2026-12-24` | **neilotoole/sq** | [Release the JSON ingest connection before returning on cancel](https://github.com/neilotoole/sq/pull/2207) |
-| `2026-12-24` | **rubysec/ruby-advisory-db** | [Add publify_core CVE-2026-158250 (GHSA-95gj-6qw6-hf79)](https://github.com/rubysec/ruby-advisory-db/pull/1400) |
 
 <p align="right"><a href="https://github.com/search?q=author%3AAyham970+type%3Apr+-user%3AAyham970&type=pullrequests&s=created&o=desc"><b>See every pull request →</b></a></p>
 
@@ -112,5 +112,5 @@ Collaborating on security tooling, detection content and developer tools.
 </p>
 
 <p align="center">
-  <sub>Stats refresh automatically · last update 2026-12-25 13:46 UTC</sub>
+  <sub>Stats refresh automatically · last update 2026-12-25 14:47 UTC</sub>
 </p>

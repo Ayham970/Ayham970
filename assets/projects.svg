@@ -26,8 +26,8 @@
   <text class="num" style="animation-delay:0.74s" x="572" y="191" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#7c8cff">11</text>
   <text x="216" y="227" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">ruby-advisory-db</text>
   <rect x="230" y="212" width="660" height="22" rx="11" fill="#161b22"/>
-  <rect class="bar" style="animation-delay:0.32s" x="230" y="212" width="240" height="22" rx="11" fill="#a371f7"/>
-  <text class="num" style="animation-delay:0.82s" x="482" y="229" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#a371f7">8</text>
+  <rect class="bar" style="animation-delay:0.32s" x="230" y="212" width="270" height="22" rx="11" fill="#a371f7"/>
+  <text class="num" style="animation-delay:0.82s" x="512" y="229" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#a371f7">9</text>
   <text x="216" y="265" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">endoflife.date</text>
   <rect x="230" y="250" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.40s" x="230" y="250" width="240" height="22" rx="11" fill="#d2a8ff"/>
