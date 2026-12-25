@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/search?q=author%3AAyham970+type%3Apr+is%3Amerged+-user%3AAyham970&type=pullrequests">
-    <img src="assets/stats.svg" alt="135 pull requests merged upstream, 45 in review, across 20 projects" width="100%" />
+    <img src="assets/stats.svg" alt="138 pull requests merged upstream, 42 in review, across 20 projects" width="100%" />
   </a>
 </p>
 
@@ -58,12 +58,12 @@ Collaborating on security tooling, detection content and developer tools.
 
 | Merged | Project | Pull request |
 | --- | --- | --- |
+| `2026-12-25` | **nuclei-templates** | [Add CVE-2026-94599 - NukeViet CMS 4.5.00 - 4.6.01 - Reflected Cross-Site Scripting](https://github.com/projectdiscovery/nuclei-templates/pull/18630) |
+| `2026-12-25` | **nuclei-templates** | [Add CVE-2026-95858 - CircleCI MCP Server 0.16.1 - 0.19.1 - Unauthenticated Tool Access...](https://github.com/projectdiscovery/nuclei-templates/pull/18628) |
+| `2026-12-25` | **nuclei-templates** | [Add CVE-2026-64854 - Versity S3 Gateway &lt; 1.7.0 - Pre-Auth LDAP Filter Injection](https://github.com/projectdiscovery/nuclei-templates/pull/18595) |
 | `2026-12-25` | **neilotoole/sq** | [Run WITH ... INSERT, UPDATE and DELETE as statements in sq sql](https://github.com/neilotoole/sq/pull/2285) |
 | `2026-12-24` | **neilotoole/sq** | [Release the JSON ingest connection before returning on cancel](https://github.com/neilotoole/sq/pull/2207) |
 | `2026-12-24` | **rubysec/ruby-advisory-db** | [Add publify_core CVE-2026-158250 (GHSA-95gj-6qw6-hf79)](https://github.com/rubysec/ruby-advisory-db/pull/1400) |
-| `2026-12-24` | **rubysec/ruby-advisory-db** | [Add css_parser CVE-2026-152881 (unpatched)](https://github.com/rubysec/ruby-advisory-db/pull/1399) |
-| `2026-12-23` | **FriendsOfPHP/security-advisories** | [Add tecnickcom/tcpdf CVE-2026-153640 (&lt;6.9.3) and CVE-2026-153641 (&lt;6.9.1)](https://github.com/FriendsOfPHP/security-advisories/pull/937) |
-| `2026-12-23` | **rubysec/ruby-advisory-db** | [Add openc3 CVE-2026-147510, CVE-2026-147525 and CVE-2026-147526 (fixed in 7.4.0)](https://github.com/rubysec/ruby-advisory-db/pull/1393) |
 
 <p align="right"><a href="https://github.com/search?q=author%3AAyham970+type%3Apr+-user%3AAyham970&type=pullrequests&s=created&o=desc"><b>See every pull request →</b></a></p>
 
@@ -112,5 +112,5 @@ Collaborating on security tooling, detection content and developer tools.
 </p>
 
 <p align="center">
-  <sub>Stats refresh automatically · last update 2026-12-25 06:47 UTC</sub>
+  <sub>Stats refresh automatically · last update 2026-12-25 07:47 UTC</sub>
 </p>

@@ -14,8 +14,8 @@
   <text class="num" style="animation-delay:0.50s" x="902" y="77" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#39d353">22</text>
   <text x="216" y="113" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">nuclei-templates</text>
   <rect x="230" y="98" width="660" height="22" rx="11" fill="#161b22"/>
-  <rect class="bar" style="animation-delay:0.08s" x="230" y="98" width="510" height="22" rx="11" fill="#2ea8c9"/>
-  <text class="num" style="animation-delay:0.58s" x="752" y="115" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#2ea8c9">17</text>
+  <rect class="bar" style="animation-delay:0.08s" x="230" y="98" width="600" height="22" rx="11" fill="#2ea8c9"/>
+  <text class="num" style="animation-delay:0.58s" x="842" y="115" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#2ea8c9">20</text>
   <text x="216" y="151" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#c9d1d9">webappanalyzer</text>
   <rect x="230" y="136" width="660" height="22" rx="11" fill="#161b22"/>
   <rect class="bar" style="animation-delay:0.16s" x="230" y="136" width="510" height="22" rx="11" fill="#58a6ff"/>
