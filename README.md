@@ -8,7 +8,7 @@ I work on application security and open source tooling. Most of my time goes int
 
 ### Open source
 
-142 pull requests merged into 20 projects I don't maintain, with 46 currently in review.
+142 pull requests merged into 20 projects I don't maintain, with 52 currently in review.
 
 | Project | Merged |
 | --- | ---: |
@@ -55,4 +55,4 @@ I work on application security and open source tooling. Most of my time goes int
 
 Python, Go, Bash, PowerShell, JavaScript and TypeScript. Linux, Docker, Kubernetes and GitHub Actions. Nuclei and Sigma.
 
-<sub>Numbers update automatically. Last update: 2026-12-29 18:57 UTC.</sub>
+<sub>Numbers update automatically. Last update: 2026-12-29 19:46 UTC.</sub>
