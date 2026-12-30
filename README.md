@@ -8,11 +8,11 @@ I work on application security and open source tooling. Most of my time goes int
 
 ### Open source
 
-142 pull requests merged into 20 projects I don't maintain, with 52 currently in review.
+145 pull requests merged into 20 projects I don't maintain, with 49 currently in review.
 
 | Project | Merged |
 | --- | ---: |
-| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [24](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3ASchemaStore/schemastore&type=pullrequests) |
+| [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [27](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3ASchemaStore/schemastore&type=pullrequests) |
 | [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | [20](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Aprojectdiscovery/nuclei-templates&type=pullrequests) |
 | [enthec/webappanalyzer](https://github.com/enthec/webappanalyzer) | [17](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Aenthec/webappanalyzer&type=pullrequests) |
 | [devicons/devicon](https://github.com/devicons/devicon) | [11](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Adevicons/devicon&type=pullrequests) |
@@ -42,12 +42,12 @@ I work on application security and open source tooling. Most of my time goes int
 
 | Date | Project | Pull request |
 | --- | --- | --- |
+| 2026-12-30 | SchemaStore/schemastore | [fix(yamllint): accept -1 to disable braces, brackets and comments spacing checks](https://github.com/SchemaStore/schemastore/pull/7146) |
+| 2026-12-30 | SchemaStore/schemastore | [fix(prometheus.rules): accept the metadata block of recording rules (Prometheus 3.17)](https://github.com/SchemaStore/schemastore/pull/7147) |
+| 2026-12-30 | SchemaStore/schemastore | [fix(pubspec): accept a dependency map with only a version](https://github.com/SchemaStore/schemastore/pull/7148) |
 | 2026-12-28 | rubysec/ruby-advisory-db | [Add pdf-reader GHSA-8pfq-4m37-x9h7 and GHSA-gw54-prvv-3882 (fixed in 2.18.0)](https://github.com/rubysec/ruby-advisory-db/pull/1420) |
 | 2026-12-28 | SchemaStore/schemastore | [taplo: add reorder_inline_tables formatter option](https://github.com/SchemaStore/schemastore/pull/7104) |
 | 2026-12-28 | SchemaStore/schemastore | [buf: allow plugin as a list of strings in buf.yaml v2 plugins](https://github.com/SchemaStore/schemastore/pull/7103) |
-| 2026-12-25 | rubysec/ruby-advisory-db | [Add pdf-reader CVE-2026-159134 (nested form XObject CPU exhaustion, unpatched)](https://github.com/rubysec/ruby-advisory-db/pull/1401) |
-| 2026-12-25 | projectdiscovery/nuclei-templates | [Add CVE-2026-94599 - NukeViet CMS 4.5.00 - 4.6.01 - Reflected Cross-Site Scripting](https://github.com/projectdiscovery/nuclei-templates/pull/18630) |
-| 2026-12-25 | projectdiscovery/nuclei-templates | [Add CVE-2026-95858 - CircleCI MCP Server 0.16.1 - 0.19.1 - Unauthenticated Tool Access...](https://github.com/projectdiscovery/nuclei-templates/pull/18628) |
 
 [All pull requests](https://github.com/search?q=author%3AAyham970+type%3Apr+-user%3AAyham970&type=pullrequests&s=created&o=desc)
 
@@ -55,4 +55,4 @@ I work on application security and open source tooling. Most of my time goes int
 
 Python, Go, Bash, PowerShell, JavaScript and TypeScript. Linux, Docker, Kubernetes and GitHub Actions. Nuclei and Sigma.
 
-<sub>Numbers update automatically. Last update: 2026-12-29 23:46 UTC.</sub>
+<sub>Numbers update automatically. Last update: 2026-12-30 00:46 UTC.</sub>
