@@ -8,15 +8,15 @@ I work on application security and open source tooling. Most of my time goes int
 
 ### Open source
 
-147 pull requests merged into 20 projects I don't maintain, with 47 currently in review.
+148 pull requests merged into 20 projects I don't maintain, with 46 currently in review.
 
 | Project | Merged |
 | --- | ---: |
 | [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore) | [27](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3ASchemaStore/schemastore&type=pullrequests) |
 | [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | [20](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Aprojectdiscovery/nuclei-templates&type=pullrequests) |
 | [enthec/webappanalyzer](https://github.com/enthec/webappanalyzer) | [17](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Aenthec/webappanalyzer&type=pullrequests) |
+| [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db) | [11](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Arubysec/ruby-advisory-db&type=pullrequests) |
 | [devicons/devicon](https://github.com/devicons/devicon) | [11](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Adevicons/devicon&type=pullrequests) |
-| [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db) | [10](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Arubysec/ruby-advisory-db&type=pullrequests) |
 | [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) | [8](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Aendoflife-date/endoflife.date&type=pullrequests) |
 | [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) | [8](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Amicrosoft/winget-pkgs&type=pullrequests) |
 | [python/typeshed](https://github.com/python/typeshed) | [7](https://github.com/search?q=author%3AAyham970%20type%3Apr%20is%3Amerged%20repo%3Apython/typeshed&type=pullrequests) |
@@ -42,12 +42,12 @@ I work on application security and open source tooling. Most of my time goes int
 
 | Date | Project | Pull request |
 | --- | --- | --- |
+| 2026-12-31 | rubysec/ruby-advisory-db | [Add five shrine advisories fixed in 3.12.0 and 3.12.1](https://github.com/rubysec/ruby-advisory-db/pull/1426) |
 | 2026-12-30 | FriendsOfPHP/security-advisories | [Add laravel/telescope CVE-2026-159167 (stored XSS in mail preview)](https://github.com/FriendsOfPHP/security-advisories/pull/941) |
 | 2026-12-30 | FriendsOfPHP/security-advisories | [Add rosell-dk/webp-convert CVE-2026-155831 (TLS certificate verification disabled)](https://github.com/FriendsOfPHP/security-advisories/pull/942) |
 | 2026-12-30 | SchemaStore/schemastore | [fix(yamllint): accept -1 to disable braces, brackets and comments spacing checks](https://github.com/SchemaStore/schemastore/pull/7146) |
 | 2026-12-30 | SchemaStore/schemastore | [fix(prometheus.rules): accept the metadata block of recording rules (Prometheus 3.17)](https://github.com/SchemaStore/schemastore/pull/7147) |
 | 2026-12-30 | SchemaStore/schemastore | [fix(pubspec): accept a dependency map with only a version](https://github.com/SchemaStore/schemastore/pull/7148) |
-| 2026-12-28 | rubysec/ruby-advisory-db | [Add pdf-reader GHSA-8pfq-4m37-x9h7 and GHSA-gw54-prvv-3882 (fixed in 2.18.0)](https://github.com/rubysec/ruby-advisory-db/pull/1420) |
 
 [All pull requests](https://github.com/search?q=author%3AAyham970+type%3Apr+-user%3AAyham970&type=pullrequests&s=created&o=desc)
 
@@ -55,4 +55,4 @@ I work on application security and open source tooling. Most of my time goes int
 
 Python, Go, Bash, PowerShell, JavaScript and TypeScript. Linux, Docker, Kubernetes and GitHub Actions. Nuclei and Sigma.
 
-<sub>Numbers update automatically. Last update: 2026-12-31 15:47 UTC.</sub>
+<sub>Numbers update automatically. Last update: 2026-12-31 16:46 UTC.</sub>
