@@ -55,4 +55,4 @@ I work on application security and open source tooling. Most of my time goes int
 
 Python, Go, Bash, PowerShell, JavaScript and TypeScript. Linux, Docker, Kubernetes and GitHub Actions. Nuclei and Sigma.
 
-<sub>Numbers update automatically. Last update: 2027-01-02 06:48 UTC.</sub>
+<sub>Numbers update automatically. Last update: 2027-01-02 07:46 UTC.</sub>
